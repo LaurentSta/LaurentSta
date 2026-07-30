@@ -1,100 +1,80 @@
 # Laurent Staelens
 
-**Formateur, concepteur e-learning et créateur de LMS open source pour l'inclusion numérique.**
+**Concepteur pédagogique digital learning, ingénieur de formation et créateur d’OnEduc.**
 
-Je conçois des dispositifs de formation numériques utilisables par des publics très variés, notamment des adultes en insertion, en reconversion ou en situation d'illettrisme numérique.
+Je conçois des dispositifs de formation numérique de l’analyse des besoins jusqu’au déploiement sur LMS, avec une attention particulière portée à l’accessibilité et aux publics éloignés du numérique.
 
-Mon fil conducteur : relier pédagogie, accessibilité et développement web pour créer des outils de formation simples, robustes et réellement praticables sur le terrain.
-
-[![Website](https://img.shields.io/badge/site-laurents.fr-004461?style=flat-square)](http://laurents.fr)
+[![Site](https://img.shields.io/badge/site-laurents.fr-004461?style=flat-square)](https://laurents.fr)
+[![OnEduc](https://img.shields.io/badge/projet-OnEduc.fr-E94D2A?style=flat-square)](https://oneduc.fr)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Laurent%20Staelens-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/laurent-staelens/)
-[![Oneduc](https://img.shields.io/badge/projet-Oneduc.fr-f97316?style=flat-square)](https://oneduc.fr)
-[![Email](https://img.shields.io/badge/contact-contact%40laurents.fr-004461?style=flat-square)](mailto:contact@laurents.fr)
+[![YouTube](https://img.shields.io/badge/YouTube-OnEduc-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@Oneduc_fr)
+[![Courriel](https://img.shields.io/badge/contact-contact%40laurents.fr-004461?style=flat-square)](mailto:contact@laurents.fr)
 
 ## Profil
 
-Formateur et concepteur e-learning depuis 2015, webmestre de formation et ancien éducateur spécialisé, je travaille à l'intersection de trois domaines :
+- 10 ans d’expérience en conception de dispositifs de formation numérique.
+- Plus de 1 000 stagiaires formés.
+- 3 certifications conçues et enregistrées au Répertoire spécifique de France Compétences.
+- 19 formations numériques validées Qualiopi, dont 2 éligibles au CPF.
+- Diplômé du DU CAFEL de l’Université Paris Nanterre, mention **Très Bien**, 17,4/20.
 
-- l'ingénierie pédagogique et la scénarisation e-learning ;
-- la formation bureautique et l'inclusion numérique ;
-- le développement web appliqué aux plateformes de formation.
+Mon parcours associe ingénierie pédagogique, formation, développement web et expérience d’éducateur spécialisé. Je conçois des outils utilisables par des adultes en insertion ou en reconversion, des personnes en situation de handicap et des personnes en difficulté avec le numérique.
 
-Je termine en juin 2026 un **Master Chef de projet e-learning au CAFEL**, Université Paris Nanterre.
+## Projet principal
 
-## Projet phare
+### [OnEduc](https://github.com/LaurentSta/Oneduc) — LMS ouvert pour l’inclusion numérique
 
-### [Oneduc](https://github.com/LaurentSta/Oneduc) - LMS open source pour l'inclusion numérique
+OnEduc est une plateforme de formation conçue pour rester simple, progressive et utilisable par les publics qui ne maîtrisent pas encore les codes du numérique.
 
-J'ai développé Oneduc parce que les LMS du marché supposent souvent une aisance numérique de base que beaucoup d'apprenants n'ont pas encore. L'objectif est de proposer une plateforme volontairement lisible, progressive et adaptée à la formation accompagnée.
-
-**Stack principale :**
-
-- Laravel / PHP
+- Laravel, PHP, JavaScript, SQL
 - Blade, Tailwind CSS, Vite
-- MySQL / MariaDB
-- SCORM 1.2 / 2004
-- Quiz natifs, tableaux de bord, outils d'animation live
+- MySQL et MariaDB
+- SCORM 1.2, quiz natifs et suivi de progression
+- Espaces dédiés aux administrateurs, formateurs et stagiaires
+- Outils d’animation pédagogique
+- Plus de 300 capsules vidéo pédagogiques associées
 
-**Liens utiles :**
-
-- Site : [oneduc.fr](https://oneduc.fr)
-- Code source : [github.com/LaurentSta/Oneduc](https://github.com/LaurentSta/Oneduc)
-- Wiki : [Documentation Oneduc](https://github.com/LaurentSta/Oneduc/wiki)
+Liens : [site](https://oneduc.fr) · [code source](https://github.com/LaurentSta/Oneduc) · [documentation](https://github.com/LaurentSta/Oneduc/wiki)
 
 ## Compétences
 
 | Domaine | Outils et pratiques |
 | --- | --- |
-| Conception e-learning | Storyline, iSpring, Captivate, H5P, Genially, SCORM |
-| LMS | Moodle, 360Learning, LearnDash, conception de parcours |
-| Développement web | PHP, Laravel, JavaScript, SQL, HTML5, CSS3 |
-| Bureautique | Word, Excel, référentiels TOSA, CléA numérique, Pix |
-| PAO & design | Illustrator, Photoshop, InDesign, Adobe XD |
-| IA générative | automatisation pédagogique, scénarisation assistée |
+| Ingénierie pédagogique | Analyse des besoins, référentiels, scénarisation, storyboard, évaluation, ingénierie de certification |
+| Outils auteurs | Articulate Storyline, Rise 360, iSpring, H5P, Genially, Captivate |
+| LMS et normes | Moodle, 360Learning, LearnDash, SCORM, xAPI |
+| Développement web | PHP, Laravel, JavaScript, SQL, HTML–CSS, Git |
+| Référentiels | TOSA, CléA numérique, Pix, DigComp, B2I |
+| Création visuelle et vidéo | Illustrator, Photoshop, InDesign, Figma, Canva, Premiere Pro |
+| IA générative | Automatisation de contenus et scénarisation assistée |
 
-## Expériences
+## Expérience récente
 
-### Concepteur e-learning et ingénieur pédagogique
+### EPIE Formation — depuis mars 2025
 
-**Indépendant, depuis 2015**
+Formateur informatique et concepteur pédagogique. Chef de projet de la plateforme Moodle de l’organisme : cadrage, architecture des parcours, paramétrage et mise en service. Conception et animation de formations bureautiques, numériques et technologiques.
 
-- Scénarisation de modules e-learning.
-- Construction de parcours pédagogiques et de référentiels de compétences.
-- Création et adaptation de supports numériques.
-- Développement d'outils LMS et de ressources interactives.
-- Accompagnement de structures de formation dans leur transformation numérique.
+### ABC Insertion — septembre 2024 à mars 2025
 
-### Formateur
+Conception et animation de formations numériques en milieu pénitentiaire, d’actions de prévention pour le parquet de Paris et d’ateliers de citoyenneté numérique en milieu scolaire.
 
-**Indépendant, depuis 2015**
+### Concepteur pédagogique et formateur indépendant — depuis 2015
 
-- Formation bureautique et numérique.
-- Accompagnement de publics adultes, débutants ou fragilisés face au numérique.
-- Préparation aux certifications et référentiels : TOSA, Pix, CléA numérique.
-- Animation en présentiel et à distance.
+Conception de certifications, parcours multimodaux, modules interactifs et dispositifs d’évaluation. Plus de 770 personnes formées pour ARERAM Relais Formation et plus de 270 pour UNIRH Formation / OHE 75.
 
-## Formations
+## Projet CAFEL
 
-- Master Chef de projet e-learning, CAFEL, Université Paris Nanterre, fin prévue juin 2026.
-- Copywriting et marketing digital.
-- Conception d'une formation.
-- Adobe Illustrator, niveau expert.
-- Diplôme de webmestre.
-- Diplôme d'État d'éducateur spécialisé.
+Conception d’un parcours de formation de formateurs à l’usage d’OnEduc :
 
-## Ce que je recherche
-
-Je suis intéressé par les projets qui croisent :
-
-- formation professionnelle ;
-- accessibilité et inclusion numérique ;
-- LMS, e-learning et outils pédagogiques open source ;
-- conception de parcours pour adultes ;
-- développement Laravel appliqué à l'éducation.
+- analyse des besoins auprès de 41 formateurs ;
+- parcours de 5 modules et prototype de 7 leçons ;
+- capsules SCORM 1.2 sous Storyline et simulateur connecté à la plateforme ;
+- tests auprès de 9 formateurs, avec un score d’utilisabilité perçue de 4,48/5 ;
+- mémoire noté 18/20 et prototype noté 18,25/20.
 
 ## Contact
 
-- Site : [laurents.fr](http://laurents.fr)
-- Email : [contact@laurents.fr](mailto:contact@laurents.fr)
+- Site : [laurents.fr](https://laurents.fr)
+- CV détaillé : [Notion](https://oneduc.notion.site/CV-Laurent-Staelens-3beb2f94f9874bb2a5ca8b2b89d2a6dd)
+- Courriel : [contact@laurents.fr](mailto:contact@laurents.fr)
 - LinkedIn : [laurent-staelens](https://www.linkedin.com/in/laurent-staelens/)
-- GitHub : [LaurentSta](https://github.com/LaurentSta)
